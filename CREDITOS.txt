@@ -1,0 +1,5 @@
+Fotos do Pexels (licença gratuita). Página de cada foto: https://www.pexels.com/photo/<número>/
+
+Mentor: imagens fornecidas pelo autor do projeto (pasta imgs-novas)
+Cortina: 39347039
+Rosa: 38408440

@@ -1,0 +1,12 @@
+{
+  "name": "irresistivel",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --target=es2020 --outfile=app.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "gsap": "3.12.5",
+    "lenis": "1.1.18"
+  }
+}
