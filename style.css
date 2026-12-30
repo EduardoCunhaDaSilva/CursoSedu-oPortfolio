@@ -18,7 +18,7 @@ h2 .s,h3 .s{font-size:1.75em;line-height:.5;margin-right:-.06em}
 .heroi{position:relative;height:100svh;min-height:680px;max-height:1100px;overflow:hidden;isolation:isolate}
 .fundo{position:absolute;inset:-4%;z-index:-3;background:linear-gradient(90deg,#050102 22%,#05010299 48%,#0000 68%,#05010266),radial-gradient(circle at 70% 40%,#ff2b3a99,#a30d1a44 30%,#0000 56%),url(img/cortina.webp) 50% 0/cover}
 .atras{position:absolute;z-index:-2;right:1vw;top:7%;font-size:20.5vw;line-height:1;color:#ff3b48;opacity:.42;white-space:nowrap;}
-.mentor{position:absolute;z-index:-1;right:max(-3vw,calc(50vw - 850px));bottom:0;height:95%;width:auto;max-width:none;filter:drop-shadow(0 0 60px #ff1f3055)}
+.mentor{position:absolute;z-index:-1;right:max(1vw,calc(50vw - 740px));bottom:0;height:95%;width:auto;max-width:none;filter:drop-shadow(0 0 60px #ff1f3055)}
 .heroi::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(#0000,#050102 94%);pointer-events:none}
 .brasas,.petalas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .chamada{position:absolute;z-index:2;left:var(--g);top:50%;transform:translateY(-50%);width:min(610px,44vw)}
@@ -77,7 +77,7 @@ label{text-align:left;font-size:15px;font-weight:500;margin:18px 0 6px}input{hei
 
 @media(max-width:1000px){.porque ul,.duvidas,.flor,.modulos header{grid-template-columns:1fr}.modulos header{gap:18px}.grade{grid-template-columns:repeat(2,1fr)}.quadro ul{grid-template-columns:1fr 1fr}.txt h3{font-size:clamp(17px,3.9vw,32px)}.txt{padding:56px 8px 18px}
 .atras{-webkit-mask:none;mask:none}.flor .rosa{order:-1;height:125vw;max-height:900px}.letra.a{top:2%}.letra.b{top:26%}.flor{padding-bottom:80px}.oferta{flex-direction:column}.valor{margin:-20px 0 0}.faixa{flex-direction:column;padding:26px 14px;text-align:center}}
-@media(max-width:820px){.heroi{height:auto;max-height:none;min-height:0;padding:min(104vw,60svh) 20px 44px}.fundo{background:radial-gradient(circle at 50% 24%,#ff2b3a99,#0000 50%),linear-gradient(#0000 34%,#050102 62%),url(img/cortina.webp) 50% 0/auto 74% #050102}.mentor{right:auto;top:26px;bottom:auto;height:auto;--w:min(122vw,72svh);width:var(--w);left:calc(50% - var(--w)/2);-webkit-mask:linear-gradient(#000 66%,#0000 99%);mask:linear-gradient(#000 66%,#0000 99%)}.heroi::after{display:none}.atras{font-size:46vw;top:2%;right:-6vw}
+@media(max-width:820px){.heroi{height:auto;max-height:none;min-height:0;padding:min(104vw,60svh) 20px 44px;--w:min(122vw,72svh)}.fundo{background:radial-gradient(circle at 50% 24%,#ff2b3a99,#0000 50%),linear-gradient(#0000 34%,#050102 62%),url(img/cortina.webp) 50% 0/auto 74% #050102}.mentor{right:auto;top:26px;bottom:auto;height:auto;width:var(--w);left:calc(50% - var(--w)/2)}.heroi::after{z-index:-1;inset:26px 0 0;height:auto;background:linear-gradient(#05010200 calc(var(--w)*.56),#050102 calc(var(--w)*.9))}.atras{font-size:46vw;top:2%;right:-6vw}
 .chamada{position:relative;left:0;top:0;transform:none;width:auto;text-align:center}.chamada h1{font-size:clamp(28px,7.6vw,46px);margin:18px 0 14px}.chamada p{margin-inline:auto;font-size:16px}
 .papel{padding:26px 16px}.papel>div{padding:28px 18px}.valor{padding:38px 22px}}
 @media(max-width:640px){.cta .btn svg{display:none}.cta>span{white-space:nowrap}.cta{font-size:13px}.quadro ul{grid-template-columns:1fr;gap:38px}.btn{padding:0 15px;font-size:14px}.cta{gap:10px;padding-left:12px;font-size:13px}.txt p{font-size:13px}.preco b{font-size:104px}.canto{width:44px;height:44px}}
@@ -86,7 +86,7 @@ label{text-align:left;font-size:15px;font-weight:500;margin:18px 0 6px}input{hei
 /* Celular */
 .barra,.pontos,.seta{display:none}.trilho{position:relative}.cta>span{white-space:nowrap}
 @media(max-width:640px){
-.heroi{padding:44svh 20px 34px}.mentor{top:14px;--w:min(114vw,62svh)}.atras{font-size:42vw}
+.heroi{padding:44svh 20px 34px;--w:min(108vw,56svh)}.mentor{top:14px}.heroi::after{top:14px;background:linear-gradient(#05010200 calc(var(--w)*.63),#050102 calc(var(--w)*.97))}.atras{font-size:42vw}
 .chamada .logo{gap:12px}.chamada .logo>svg{width:29px;height:53px}.chamada .logo b{font-size:24px}.chamada .logo .s{font-size:19px}
 .chamada h1{font-size:clamp(24px,7.1vw,32px);margin:12px 0 10px}.chamada p{font-size:15px;line-height:1.5;margin-bottom:18px;text-wrap:balance}
 .porque{padding:64px 20px 30px}.porque ul{margin-top:30px}.porque li{display:grid;grid-template-columns:44px 1fr;column-gap:16px;padding:26px 18px;border-width:6px}.porque li+li{border-top:0}.porque .ico{width:44px;height:44px;grid-row:1/3;margin:0}.porque h3{font-size:18px}.porque p{grid-column:2;margin-top:8px;font-size:15px}.porque .canto{display:none}
